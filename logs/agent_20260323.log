@@ -1,0 +1,370 @@
+2026-03-23 11:09:04,159 - agent - ERROR - file_handler.py:49 -  [listdir_with_allowed_type]data不是文件夹
+2026-03-23 11:09:04,159 - agent - ERROR - file_handler.py:14 -  [md5计算]文件txt不存在
+2026-03-23 11:11:51,518 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问.pdf加载失败：name 'f' is not defined
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 94, in load_document
+    save_md5_hex(md5_hex)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 53, in save_md5_hex
+    f.write(md5_for_check + "\n")
+NameError: name 'f' is not defined
+2026-03-23 11:11:51,523 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt
+2026-03-23 11:11:51,537 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt
+2026-03-23 11:11:51,541 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\故障排除.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\故障排除.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\故障排除.txt
+2026-03-23 11:11:51,545 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\维护保养.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\维护保养.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\维护保养.txt
+2026-03-23 11:11:51,548 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\选购指南.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\选购指南.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\选购指南.txt
+2026-03-23 11:12:40,107 - agent - INFO - vector_store.py:96 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问.pdf内容加载成功
+2026-03-23 11:12:40,112 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt
+2026-03-23 11:12:40,113 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt
+2026-03-23 11:12:40,113 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\故障排除.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\故障排除.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\故障排除.txt
+2026-03-23 11:12:40,118 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\维护保养.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\维护保养.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\维护保养.txt
+2026-03-23 11:12:40,118 - agent - ERROR - vector_store.py:99 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\选购指南.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\选购指南.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 79, in load_document
+    document: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 57, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\选购指南.txt
+2026-03-23 11:17:35,782 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-03-23 11:17:35,782 - agent - ERROR - vector_store.py:103 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 83, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 61, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt
+2026-03-23 11:17:35,784 - agent - ERROR - vector_store.py:103 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 83, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 61, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt
+2026-03-23 11:17:35,784 - agent - ERROR - vector_store.py:103 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\故障排除.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\故障排除.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 83, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 61, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\故障排除.txt
+2026-03-23 11:17:35,788 - agent - ERROR - vector_store.py:103 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\维护保养.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\维护保养.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 83, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 61, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\维护保养.txt
+2026-03-23 11:17:35,788 - agent - ERROR - vector_store.py:103 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\选购指南.txt加载失败：Error loading F:\Ai大模型RAG与智能体开发\data\选购指南.txt
+Traceback (most recent call last):
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 83, in load_document
+    documents: list[Document] = get_file_documents(path)
+  File "F:\Ai大模型RAG与智能体开发\rag\vector_store.py", line 61, in get_file_documents
+    return txt_loader(read_path)
+  File "F:\Ai大模型RAG与智能体开发\utils\file_handler.py", line 63, in txt_loader
+    return TextLoader(filepath).load()
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "E:\anaconda\envs\py310\lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading F:\Ai大模型RAG与智能体开发\data\选购指南.txt
+2026-03-23 11:19:40,763 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-03-23 11:19:43,967 - agent - INFO - vector_store.py:100 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt内容加载成功
+2026-03-23 11:19:48,277 - agent - INFO - vector_store.py:100 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt内容加载成功
+2026-03-23 11:19:54,382 - agent - INFO - vector_store.py:100 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\故障排除.txt内容加载成功
+2026-03-23 11:19:58,106 - agent - INFO - vector_store.py:100 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\维护保养.txt内容加载成功
+2026-03-23 11:20:02,438 - agent - INFO - vector_store.py:100 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\选购指南.txt内容加载成功
+2026-03-23 11:20:41,039 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-03-23 11:20:41,039 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-03-23 11:20:41,039 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-03-23 11:20:41,040 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\故障排除.txt内容已经存在知识库内，跳过
+2026-03-23 11:20:41,040 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\维护保养.txt内容已经存在知识库内，跳过
+2026-03-23 11:20:41,040 - agent - INFO - vector_store.py:78 -  [加载知识库]F:\Ai大模型RAG与智能体开发\data\选购指南.txt内容已经存在知识库内，跳过
+2026-03-23 13:08:56,575 - agent - WARNING - agent_tools.py:89 -  [fetch_external_data]未能检索到用户：1021在2025-01的使用记录
+2026-03-23 13:50:29,492 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 13:53:13,430 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 13:54:50,119 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 13:54:50,119 - agent - DEBUG - middleware.py:43 -  [log_before_model]HumanMessage | 扫地机器人在我所在的地区的气温下如何保养
+2026-03-23 13:54:56,231 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_user_location
+2026-03-23 13:54:56,232 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-03-23 13:54:56,232 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'get_user_location', 'args': {}, 'id': 'call_f712050faacd482ab26fa5d6', 'type': 'tool_call'}调用成功
+2026-03-23 13:54:56,232 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有3条消息。
+2026-03-23 13:54:56,232 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | 合肥
+2026-03-23 13:54:58,684 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_weather
+2026-03-23 13:54:58,684 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'city': '合肥'}
+2026-03-23 13:54:58,685 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'get_weather', 'args': {'city': '合肥'}, 'id': 'call_3c90d8c64fab4c4f9d689081', 'type': 'tool_call'}调用成功
+2026-03-23 13:54:58,685 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有5条消息。
+2026-03-23 13:54:58,685 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21,最近6小时降雨概率极低
+2026-03-23 13:55:07,116 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：rag_summarize
+2026-03-23 13:55:07,116 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'query': '扫地机器人在26摄氏度50%湿度环境下的保养方法'}
+2026-03-23 13:55:12,005 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'rag_summarize', 'args': {'query': '扫地机器人在26摄氏度50%湿度环境下的保养方法'}, 'id': 'call_969c67deec4e468a8a6477b9', 'type': 'tool_call'}调用成功
+2026-03-23 13:55:12,006 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有7条消息。
+2026-03-23 13:55:12,006 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | 在26摄氏度50%湿度环境下，扫地机器人保养应每日使用后用干软布擦拭机身外壳，去除灰尘和水渍；每次清扫完成后及时清理防撞条缝隙中的毛发和线头，防止卡顿。该环境未在参考资料中被特别归类，因此适用通用基础维护措施。
+2026-03-23 14:00:58,236 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有1条消息。
+2026-03-23 14:00:58,236 - agent - DEBUG - middleware.py:43 -  [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-03-23 14:01:00,735 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：fill_context_for_report
+2026-03-23 14:01:00,735 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-03-23 14:01:00,735 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'fill_context_for_report', 'args': {}, 'id': 'call_924b0cf38a394b7aa2e2c999', 'type': 'tool_call'}调用成功
+2026-03-23 14:01:00,736 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有3条消息。
+2026-03-23 14:01:00,736 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-03-23 14:01:01,576 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_user_id
+2026-03-23 14:01:01,576 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-03-23 14:01:01,576 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'get_user_id', 'args': {}, 'id': 'call_5c0e2fdcd6e944f0a103a1af', 'type': 'tool_call'}调用成功
+2026-03-23 14:01:01,577 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有5条消息。
+2026-03-23 14:01:01,577 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | 1005
+2026-03-23 14:01:06,666 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：get_current_month
+2026-03-23 14:01:06,666 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{}
+2026-03-23 14:01:06,666 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'get_current_month', 'args': {}, 'id': 'call_10a20df09aff43359462adcb', 'type': 'tool_call'}调用成功
+2026-03-23 14:01:06,667 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有7条消息。
+2026-03-23 14:01:06,667 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | 2025-04
+2026-03-23 14:01:09,982 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：fetch_external_data
+2026-03-23 14:01:09,982 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'user_id': '1005', 'month': '2025-04'}
+2026-03-23 14:01:09,983 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'fetch_external_data', 'args': {'user_id': '1005', 'month': '2025-04'}, 'id': 'call_b1130a876d9d45eb8c5f1f00', 'type': 'tool_call'}调用成功
+2026-03-23 14:01:09,984 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有9条消息。
+2026-03-23 14:01:09,984 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | {"特征": "120㎡ | 老人 | 防滑砖", "效率": "手动操作占比:85%\\n定时清扫使用率:5次/周", "耗材": "电池衰减:28%\\n水箱使用率:50%", "对比": "语音控制功能已安装+操作熟练度提升"}
+2026-03-23 14:01:21,634 - agent - INFO - middleware.py:20 -  [tool monitor]执行工具：rag_summarize
+2026-03-23 14:01:21,634 - agent - INFO - middleware.py:21 -  [tool monitor]传入参数：{'query': '老人使用扫地机器人建议 防滑砖地面清洁'}
+2026-03-23 14:01:24,517 - agent - INFO - middleware.py:25 -  [tool monitor]工具{'name': 'rag_summarize', 'args': {'query': '老人使用扫地机器人建议 防滑砖地面清洁'}, 'id': 'call_e1fb88c7671549a7b857d77b', 'type': 'tool_call'}调用成功
+2026-03-23 14:01:24,518 - agent - INFO - middleware.py:41 -  [log_before_model]即将调用模型，带有11条消息。
+2026-03-23 14:01:24,518 - agent - DEBUG - middleware.py:43 -  [log_before_model]ToolMessage | 防滑砖地面属于老旧地砖环境，建议清扫后立即清理机身底部和轮组的泥沙，防止配件磨损，并减少拖地频次，避免灰尘结块。
